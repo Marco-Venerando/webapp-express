@@ -3,6 +3,10 @@ const app = express();
 
 const moviesRouter = require("./routers/movies");
 
+const cors = require("cors");
+
+app.use(cors());
+
 // middleware
 const notFound = require("./middleware/notFound");
 const errorHandler = require("./middleware/errorHandler");
